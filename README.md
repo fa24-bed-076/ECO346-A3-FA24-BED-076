@@ -1,12 +1,11 @@
-# ECO346 Assignment 3 
+# ECO346 Assignment 3
 
-**Name:** Uswah Zahid
-**Reg No:** FA24-BED-076
-**Course:** Data Visualization Techniques for Economists (ECO346)
-**Section:** B
-**Language:** Python (Google Colab)
-**Focus country:** Equatorial Guinea (GNQ)
-
+- **Name:** Uswah Zahid
+- **Reg No:** FA24-BED-076
+- **Course:** Data Visualization Techniques for Economists (ECO346)
+- **Section:** B
+- **Language:** Python (Google Colab)
+- **Focus country:** Equatorial Guinea (GNQ)
 
 ---
 

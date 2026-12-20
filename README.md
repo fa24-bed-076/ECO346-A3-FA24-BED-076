@@ -1,12 +1,12 @@
-# ECO346 Assignment 3 - FA24-BED-076
+# ECO346 Assignment 3 
 
-**Course:** Data Visualization Techniques for Economists (ECO346), Section B
+**Name:** Uswah Zahid
+**Reg No:** FA24-BED-076
+**Course:** Data Visualization Techniques for Economists (ECO346)
+**Section:** B
 **Language:** Python (Google Colab)
-**Focus country:** Equatorial Guinea (GNQ), row 76 of countries.csv
-**Code:** `code/ECO346-A3-FA24-BED-076.ipynb`
-**Figures:** `figures/` (SVG)
+**Focus country:** Equatorial Guinea (GNQ)
 
-All data was read directly from the course repository (raw.githubusercontent.com/rafi-amiruddin/DVTE/main/data/).
 
 ---
 
